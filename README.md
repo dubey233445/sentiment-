@@ -35,7 +35,7 @@ pip install scikit-learn seaborn matplotlib joblib
 (If `nltk` resources are missing, the notebook will auto-download them.)
 
 ### 2. Add Dataset
-Place `IMDB Dataset.csv` at the project root (same directory as the notebook). The notebook attempts to infer the text and label columns (e.g., `review`, `sentiment`). Labels are mapped to binary: 1 = positive, 0 = negative.
+Place `IMDB Dataset.csv` or (https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) at the project root (same directory as the notebook). The notebook attempts to infer the text and label columns (e.g., `review`, `sentiment`). Labels are mapped to binary: 1 = positive, 0 = negative.
 
 ### 3. Run the Notebook
 Open `senti.ipynb` and execute cells top to bottom. You can skip the dataset-loading cell because the cleaning cell auto-loads if necessary.
@@ -110,4 +110,5 @@ Provide your chosen license (e.g., MIT) if you intend to share/distribute.
 - Log metrics & parameters with MLflow or Weights & Biases.
 
 ---
-Feel free to extend or ask for a variant tailored to deployment, deep learning, or benchmarking.
+
+
